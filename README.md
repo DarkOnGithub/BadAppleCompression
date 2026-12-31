@@ -1,6 +1,6 @@
 # Bad Apple Video Player for TI-83 CE Calculators
 
-A program to play "Bad Apple" on a TI-83 Premium CE calculator.
+Custom video compression and playback experiment for running Bad Apple on a TI-83 Premium CE.
 
 ## Quick Start
 
